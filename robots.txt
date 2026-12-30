@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://fiercemadnez-ux.github.io/yelena-rider/sitemap.xml
+Sitemap: https://fiercemadnez-ux.github.io/Yelena-Rider/sitemap.xml
